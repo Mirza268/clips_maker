@@ -1,0 +1,10 @@
+.git
+__pycache__/
+output/
+shorts/
+shorts_uploaded/
+client_secret.json
+token.json
+state.json
+.env
+*.md
