@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated videos
+output/
+shorts/
+shorts_uploaded/
+
+# Secrets - NEVER commit these
+client_secret.json
+token.json
+state.json
+.env
+
+# Misc
+*.bak
